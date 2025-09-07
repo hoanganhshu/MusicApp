@@ -1,0 +1,81 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <!-- Video từ Host -->
+    <FrameLayout
+        android:id="@+id/agora_remote_video"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#000" />
+
+    <!-- Overlay UI -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+
+
+
+
+
+
+            <ImageView
+                android:id="@+id/btnLeaveAudience"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/back"
+
+                />
+
+
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <!-- Comment list -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerComments"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:background="#66000000"
+            android:padding="8dp" />
+
+        <!-- Input + nút tim -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <EditText
+                android:id="@+id/editCommentAudience"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Nhập bình luận..."
+                android:background="@android:color/white"
+                android:padding="8dp"/>
+
+            <ImageView
+                android:id="@+id/btnSend"
+                android:src="@drawable/send_message"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:text="Gửi" />
+
+            <ImageView
+                android:src="@drawable/love"
+                android:id="@+id/btnHeart"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+              />
+        </LinearLayout>
+    </LinearLayout>
+
+</FrameLayout>

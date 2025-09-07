@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="#1C1C1E"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Nút quay lại -->
+        <ImageView
+            android:id="@+id/btn_back_listsong"
+            android:layout_width="25dp"
+            android:layout_height="25dp"
+            android:layout_margin="16dp"
+            android:src="@drawable/back"
+            app:tint="#FFFFFF"/>
+
+        <!-- Thanh tìm kiếm -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="16dp">
+
+            <androidx.appcompat.widget.SearchView
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:iconifiedByDefault="true"
+                android:backgroundTint="#3F3F49"
+                app:queryHint="Tìm trong danh sách phát"
+                android:id="@+id/searchviewfragment"
+
+                />
+
+
+        </LinearLayout>
+
+        <!-- Ảnh playlist -->
+        <ImageView
+            android:layout_width="250dp"
+            android:layout_height="250dp"
+            android:layout_margin="16dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="10dp"
+            android:id="@+id/playlist_image_songlist"
+            android:scaleType="centerCrop"
+            android:src="@drawable/image"/>
+
+        <!-- Tiêu đề playlist -->
+        <TextView
+            android:layout_marginTop="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tuyển tập của Lana Del Rey"
+            android:id="@+id/name_album_songlist"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:paddingHorizontal="16dp"
+            android:textStyle="bold"/>
+
+        <!-- Mô tả và thông tin -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Dành riêng cho bạn bởi Spotify • 3 giờ 21 phút"
+            android:id="@+id/discription_album_songlist"
+            android:textColor="#AAAAAA"
+            android:paddingHorizontal="16dp"
+            android:paddingTop="4dp"
+            android:textSize="14sp"/>
+
+        <!-- Các nút thao tác: thêm, tải xuống -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="start"
+            android:layout_marginLeft="20dp"
+            android:padding="16dp">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/add"
+                android:id="@+id/btn_add_listsong"
+                app:tint="#FFFFFF"
+                android:layout_marginEnd="16dp"/>
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginLeft="10dp"
+                android:src="@drawable/downloading"
+                android:id="@+id/btn_downloading_listsong"
+                app:tint="#FFFFFF"
+                android:layout_marginEnd="16dp"/>
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginLeft="10dp"
+                android:src="@drawable/more"
+                android:id="@+id/btn_more_listsong"
+                app:tint="#FFFFFF"/>
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_gravity="end"
+                android:src="@drawable/pause"
+                android:id="@+id/btn_play"
+                android:layout_marginLeft="180dp"
+                app:tint="#FFFFFF"/>
+        </LinearLayout>
+
+        <!-- Danh sách bài hát (giả lập 1 bài) -->
+       <androidx.recyclerview.widget.RecyclerView
+           android:layout_width="match_parent"
+           android:layout_marginLeft="5dp"
+           android:id="@+id/recyclerview_songlist"
+           android:layout_height="wrap_content"/>
+
+
+
+
+    </LinearLayout>
+
+</androidx.core.widget.NestedScrollView>

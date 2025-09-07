@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.SearchFragmentShow">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+        <com.google.android.material.appbar.AppBarLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <androidx.appcompat.widget.Toolbar
+                android:id="@+id/toolbar_search"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+               >
+
+                <androidx.appcompat.widget.SearchView
+                    android:layout_marginLeft="5dp"
+                    android:id="@+id/searchViewfragmentshow"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:iconifiedByDefault="false"
+                    android:queryHint="Search songs..." />
+            </androidx.appcompat.widget.Toolbar>
+
+        </com.google.android.material.appbar.AppBarLayout>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="40dp">
+            <Button
+                android:layout_marginLeft="15dp"
+                android:id="@+id/buttonsearchview"
+
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:textColor="@color/white"
+                android:text="Song"
+                android:visibility="visible"/>
+
+            <Button
+                android:layout_marginLeft="10dp"
+                android:id="@+id/button2searchviewRadio"
+
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:textColor="@color/white"
+                android:text="Radio"
+                android:visibility="visible"/>
+
+            <Button
+                android:textColor="@color/white"
+
+                android:layout_marginLeft="10dp"
+                android:id="@+id/button3searchviewartist"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="Artist"
+                android:visibility="visible"/>
+            <Button
+                android:textColor="@color/white"
+
+                android:layout_marginLeft="10dp"
+                android:id="@+id/button4searchviewalbum"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="Album"
+                android:visibility="visible"/>
+
+
+        </LinearLayout>
+
+
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerViewSongSearch"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="10dp"/>
+
+    </LinearLayout>
+
+</FrameLayout>

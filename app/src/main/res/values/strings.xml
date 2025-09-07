@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Music_App</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="default_web_client_id">152905855846-u3e569fkr41surrjnttul58kvauh40f6.apps.googleusercontent.com</string>
+
+
+</resources>

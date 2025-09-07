@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:title="Home"
+        android:id="@+id/home"
+        android:color="@android:color/white" android:state_checked="true"
+
+        android:icon="@drawable/home"/>
+    <item android:title="Search"
+        android:id="@+id/search"
+        android:icon="@drawable/search"
+        android:color="@android:color/white" android:state_checked="true"
+        />
+    <item android:title="Libarary"
+        android:id="@+id/libarary"
+        android:color="@android:color/white" android:state_checked="true"
+        android:icon="@drawable/library"/>
+    <item android:title="Create"
+        android:id="@+id/create"
+        android:color="@android:color/white" android:state_checked="true"
+        android:icon="@drawable/create"
+         />
+
+</menu>

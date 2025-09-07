@@ -1,0 +1,101 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Video của Host -->
+    <FrameLayout
+        android:id="@+id/agora_local_video"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#000" />
+
+    <!-- Background overlay -->
+    <ImageView
+        android:id="@+id/bgImage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:visibility="gone" />
+
+    <!-- Overlay UI -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <!-- Top bar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/textViewers"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="👀 0"
+                android:textColor="#fff"
+                android:textSize="16sp" />
+
+
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <!-- Comment list -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerComments"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:background="#66000000"
+            android:padding="8dp" />
+
+        <!-- Bottom buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="16dp"
+            android:gravity="center">
+
+            <de.hdodenhof.circleimageview.CircleImageView
+                android:id="@+id/btnSwitchLiveStream"
+                android:src="@drawable/change"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_marginRight="40dp"
+                app:tint="#FFFFFF"
+
+
+                 />
+            <de.hdodenhof.circleimageview.CircleImageView
+
+                android:src="@drawable/call"
+                android:id="@+id/btnEndLiveStream"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:layout_gravity="center"
+                android:text="Kết thúc"
+
+                android:backgroundTint="#E53935"
+                android:textColor="#fff"/>
+
+            <de.hdodenhof.circleimageview.CircleImageView
+                android:id="@+id/btnBackgroundLiveStream"
+                android:src="@drawable/background"
+                android:layout_width="50dp"
+                android:layout_marginLeft="40dp"
+                android:tint="#FFFFFF"
+                android:layout_height="50dp"
+                android:backgroundTint="@color/white"
+              />
+        </LinearLayout>
+    </LinearLayout>
+
+</FrameLayout>
